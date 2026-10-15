@@ -1,0 +1,128 @@
+<script src="{{ "js/view-count.js" | relURL }}" defer></script>
+
+<div id="img-lightbox" class="img-lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Vista ampliada de imagen">
+  <button type="button" class="img-lightbox__backdrop" aria-label="Cerrar" tabindex="-1"></button>
+  <figure class="img-lightbox__figure">
+    <img class="img-lightbox__img" src="" alt="">
+    <figcaption class="img-lightbox__caption"></figcaption>
+  </figure>
+  <button type="button" class="img-lightbox__close" aria-label="Cerrar">&times;</button>
+</div>
+<script>
+(function () {
+  function classifyThumb(img) {
+    var w = img.naturalWidth;
+    var h = img.naturalHeight;
+    if (!w || !h) return;
+    img.classList.remove(
+      "resource-thumb--portrait",
+      "resource-thumb--landscape",
+      "resource-thumb--contain"
+    );
+    if (h > w) {
+      img.classList.add("resource-thumb--portrait");
+      // ponytail: taller-than-box images letterbox instead of cropping
+      if (h / w > 340 / 260) {
+        img.classList.add("resource-thumb--contain");
+      }
+    } else {
+      img.classList.add("resource-thumb--landscape");
+      // ponytail: wider-than-box logos/banners letterbox instead of cropping
+      if (w / h > 480 / 300) {
+        img.classList.add("resource-thumb--contain");
+      }
+    }
+  }
+
+  document.querySelectorAll(".post-content img").forEach(function (img) {
+    if (img.complete && img.naturalWidth) {
+      classifyThumb(img);
+    } else {
+      img.addEventListener("load", function () { classifyThumb(img); });
+    }
+  });
+
+  var lb = document.getElementById("img-lightbox");
+  if (!lb) return;
+  var lbImg = lb.querySelector(".img-lightbox__img");
+  var lbCap = lb.querySelector(".img-lightbox__caption");
+  var lbClose = lb.querySelector(".img-lightbox__close");
+  var lastFocus = null;
+  var inertRoots = [];
+
+  function getFocusable() {
+    return [lbClose].filter(function (el) {
+      return el && !el.disabled && el.offsetParent !== null;
+    });
+  }
+
+  function setPageInert(on) {
+    inertRoots.forEach(function (el) {
+      if (on) el.setAttribute("inert", "");
+      else el.removeAttribute("inert");
+    });
+  }
+
+  function openLightbox(img) {
+    lastFocus = document.activeElement;
+    lbImg.src = img.currentSrc || img.src;
+    lbImg.alt = img.alt || "";
+    lbCap.textContent = img.alt || "";
+    lbCap.hidden = !img.alt;
+    lb.hidden = false;
+    lb.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+    inertRoots = [];
+    document.querySelectorAll("body > *:not(#img-lightbox)").forEach(function (el) {
+      inertRoots.push(el);
+    });
+    setPageInert(true);
+    lbClose.focus();
+  }
+
+  function closeLightbox() {
+    lb.hidden = true;
+    lb.setAttribute("aria-hidden", "true");
+    lbImg.removeAttribute("src");
+    document.body.style.overflow = "";
+    setPageInert(false);
+    inertRoots = [];
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  document.querySelectorAll(".post-content img").forEach(function (img) {
+    if (img.closest("a")) return;
+    img.classList.add("img-zoomable");
+    img.setAttribute("role", "button");
+    img.setAttribute("tabindex", "0");
+    var label = img.alt
+      ? "Ampliar imagen: " + img.alt
+      : "Ampliar imagen";
+    img.setAttribute("aria-label", label);
+    img.removeAttribute("title");
+    img.addEventListener("click", function () { openLightbox(img); });
+    img.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        openLightbox(img);
+      }
+    });
+  });
+
+  lb.querySelector(".img-lightbox__backdrop").addEventListener("click", closeLightbox);
+  lbClose.addEventListener("click", closeLightbox);
+  document.addEventListener("keydown", function (e) {
+    if (lb.hidden) return;
+    if (e.key === "Escape") {
+      closeLightbox();
+      return;
+    }
+    if (e.key !== "Tab") return;
+    // Focus trap: only close button is in the cycle (backdrop is tabindex -1)
+    var focusable = getFocusable();
+    if (!focusable.length) return;
+    e.preventDefault();
+    focusable[0].focus();
+  });
+})();
+</script>

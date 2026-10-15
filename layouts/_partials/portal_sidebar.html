@@ -1,0 +1,10 @@
+<aside class="portal-sidebar" aria-label="Navegación por sección">
+  <nav class="portal-sidebar__nav" aria-label="Secciones de recursos">
+    <p class="portal-sidebar__label" id="portal-sections-label">Secciones</p>
+    <a class="portal-sidebar__link portal-sidebar__link--active" href="#recursos" aria-current="true">Todos los recursos</a>
+    {{- range site.Data.recursos.categories }}
+    <a class="portal-sidebar__link" href="#cat-{{ .name | urlize }}">{{ .name }}</a>
+    {{- end }}
+    <a class="portal-sidebar__link portal-sidebar__link--search" href="/search/">Buscar</a>
+  </nav>
+</aside>

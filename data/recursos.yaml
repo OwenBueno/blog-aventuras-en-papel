@@ -1,0 +1,70 @@
+categories:
+  - name: Calendario y planeación
+    items:
+      - title: Calendario escolar estatal Guanajuato
+        url: /calendario-escolar/
+        image: images/calendario-escolar/calendario-portada.jpg
+        description: Calendario oficial de 185 días de clase.
+
+  - name: Materiales de aula
+    items:
+      - title: Material para alfabetización
+        url: /material-alfabetizacion/
+        image: images/material-alfabetizacion/materiales-aula.jpg
+        description: Plantillas, referentes visuales y fichas para el aula.
+      - title: Material bibliográfico — Aventuras en Papel
+        url: /material-aventuras-en-papel/
+        image: images/material-aventuras-en-papel/kit-alfabetizacion.jpg
+        description: Kits, manuales y secuencias didácticas por grado.
+      - title: Primer grado
+        url: /primer-grado/
+        image: images/primer-grado/taller-1.png
+        description: Taller, lecturas y materiales de apoyo para 1.º grado.
+
+  - name: Evaluación e intervención
+    items:
+      - title: Evaluación formativa
+        url: /evaluacion-formativa/
+        image: images/evaluacion-formativa/portada-evaluacion.jpg
+        description: Instrumentos IDAI, ICE, Hess-Mora e interpretaciones.
+      - title: Intervenciones educativas
+        url: /intervenciones-educativas/
+        image: images/intervenciones-educativas/intervenciones-portada.png
+        description: Conferencias, Tipi Lector y visitas pedagógicas.
+
+  - name: Formación y videos
+    items:
+      - title: Arranque de la PAF 2025–2026
+        url: /arranque-paf-2025-2026/
+        image: images/arranque-paf-2025-2026/conferencia-ecosistema.jpg
+        description: Conferencias y experiencias exitosas del arranque.
+      - title: Videos — Trayecto formativo 24–25
+        url: /videos-trayecto-formativo/
+        image: images/videos-trayecto-formativo/trayecto.png
+        description: Índice del trayecto formativo por módulos.
+      - title: Videos — Asesoría LEEL
+        url: /videos-asesoria-leel/
+        image: images/videos-asesoria-leel/leel-youtube.jpg
+        description: Líderes Especialistas en Lengua.
+      - title: Microtaller
+        url: /microtaller/
+        image: images/microtaller/microtaller-portada.jpg
+        description: Microtalleres de tercer grado e intervención en grupos pequeños.
+
+  - name: Lectura y biblioteca
+    items:
+      - title: Libros Tipi Lector
+        url: /libros-tipi-lector/
+        image: images/libros-tipi-lector/tipi-lector-portada.jpg
+        description: Catálogo, actividades y cantos de bienvenida.
+      - title: Biblioteca
+        url: /biblioteca/
+        image: images/biblioteca/biblioteca-natura-2.jpg
+        description: Biblioteca Natura y materiales de consulta.
+
+  - name: Políticas y estrategias
+    items:
+      - title: 2.º Foro — Política de Aprendizajes Fundamentales
+        url: /segundo-foro-paf/
+        image: images/segundo-foro-paf/foro-paf.jpg
+        description: Cierre 2024–2025 — presentaciones y evidencias.

@@ -1,0 +1,11 @@
+{{- define "main" }}
+<div class="portal-page">
+  {{- partial "home_hero.html" . }}
+  <div class="portal-layout">
+    {{- partial "portal_sidebar.html" . }}
+    <div class="portal-main">
+      {{- partial "resource_cards.html" . }}
+    </div>
+  </div>
+</div>
+{{- end }}

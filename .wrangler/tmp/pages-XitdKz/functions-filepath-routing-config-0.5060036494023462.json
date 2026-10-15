@@ -1,0 +1,13 @@
+{
+  "routes": [
+    {
+      "routePath": "/api/views",
+      "mountPath": "/api",
+      "method": "GET",
+      "module": [
+        "api/views.js:onRequestGet"
+      ]
+    }
+  ],
+  "baseURL": "/"
+}

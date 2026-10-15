@@ -1,0 +1,32 @@
+<header class="header site-header">
+    <div class="site-header__accent" aria-hidden="true"></div>
+    <nav class="header-nav site-header__nav" aria-label="Principal">
+        <div class="logo site-logo">
+            <a href="{{ "" | absLangURL }}" class="site-logo__link" accesskey="h" title="{{ site.Title }} (Alt + H)">
+                <img class="site-logo__mark" src="/images/logo.svg" alt="" width="44" height="44" loading="eager">
+                <span class="site-logo__text">
+                    <span class="site-logo__title">Sector 01 Primaria</span>
+                    <span class="site-logo__subtitle">Alfabetización en Sentido Amplio</span>
+                </span>
+            </a>
+        </div>
+        {{- $currentPage := . }}
+        <ul id="menu" class="menu site-menu">
+            {{- range site.Menus.main }}
+            {{- $menu_item_url := (cond (strings.HasSuffix .URL "/") .URL (printf "%s/" .URL) ) | absLangURL }}
+            {{- $page_url := $currentPage.Permalink | absLangURL }}
+            {{- $is_search := eq (site.GetPage .KeyName).Layout `search` }}
+            {{- $is_active := eq $menu_item_url $page_url }}
+            <li>
+                <a href="{{ .URL | absLangURL }}"
+                    class="site-menu__link{{- if $is_active }} site-menu__link--active{{- end }}"
+                    title="{{ .Title | default .Name }}{{- cond $is_search " (Alt + /)" "" }}"
+                    {{- if $is_active }} aria-current="page"{{- end }}
+                    {{- cond $is_search " accesskey=/" "" }}>
+                    {{- .Name -}}
+                </a>
+            </li>
+            {{- end }}
+        </ul>
+    </nav>
+</header>

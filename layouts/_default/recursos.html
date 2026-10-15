@@ -1,0 +1,18 @@
+{{- define "main" }}
+<div class="portal-page">
+  <header class="portal-top">
+    {{- partial "breadcrumbs.html" . }}
+    <h1 class="portal-top__title">{{ .Title }}</h1>
+    {{- partial "view_count.html" . }}
+    {{- with .Content }}
+    <div class="portal-top__intro post-content">{{ . }}</div>
+    {{- end }}
+  </header>
+  <div class="portal-layout">
+    {{- partial "portal_sidebar.html" . }}
+    <div class="portal-main portal-main--recursos">
+      {{- partial "resource_cards.html" . }}
+    </div>
+  </div>
+</div>
+{{- end }}

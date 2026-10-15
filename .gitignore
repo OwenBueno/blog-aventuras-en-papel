@@ -1,0 +1,12 @@
+# Hugo build output — regenerated on every `hugo` run
+/public/
+
+# Hugo resource cache (processed assets)
+/resources/
+
+# Hugo build lock file
+.hugo_build.lock
+
+# OS files
+.DS_Store
+Thumbs.db

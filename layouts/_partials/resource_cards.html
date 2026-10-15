@@ -1,0 +1,36 @@
+<section id="recursos" class="resource-hub">
+  {{- if and (not .IsHome) .Content }}
+  {{- /* intro rendered in portal-top on recursos page */ -}}
+  {{- end }}
+
+  {{- range site.Data.recursos.categories }}
+  <div class="resource-category" id="cat-{{ .name | urlize }}">
+    <div class="resource-category__header">
+      <h2 class="resource-category__title">{{ .name }}</h2>
+      <span class="resource-category__count">{{ len .items }} recursos</span>
+    </div>
+    <div class="resource-grid">
+      {{- range .items }}
+      <a class="resource-card" href="{{ .url | relURL }}">
+        <div class="resource-card__img-wrap">
+          <img
+            class="resource-card__img"
+            src="/{{ .image }}"
+            alt=""
+            loading="lazy"
+            width="400"
+            height="225">
+        </div>
+        <div class="resource-card__body">
+          <h3 class="resource-card__title">{{ .title }}</h3>
+          <p class="resource-card__desc">{{ .description }}</p>
+          <span class="resource-card__arrow" aria-hidden="true">→</span>
+        </div>
+      </a>
+      {{- end }}
+    </div>
+  </div>
+  {{- end }}
+
+  <p class="resource-hub__search">¿Buscas algo específico? Usa la <a href="/search/">búsqueda</a> del sitio.</p>
+</section>

@@ -1,0 +1,13 @@
+# Cloudflare Pages — view counter
+# After creating the KV namespace in the dashboard, paste its ID below.
+# Or bind via: Pages project → Settings → Bindings → KV namespace
+#   Variable name: PAGE_VIEWS
+
+name = "01sectorprimaria"
+compatibility_date = "2026-09-03"
+pages_build_output_dir = "public"
+
+[[kv_namespaces]]
+binding = "PAGE_VIEWS"
+id = "6c32906a304c44089e35174e06e0e080"
+# preview_id = "REPLACE_WITH_PREVIEW_KV_ID"  # optional

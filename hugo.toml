@@ -1,0 +1,84 @@
+# =============================================================================
+# 01 Sector Primaria — Production Hugo Configuration
+# Theme: PaperMod (https://github.com/adityatelange/hugo-PaperMod)
+# Deploy target: https://01sectorprimaria.pages.dev
+# =============================================================================
+
+baseURL = "https://01sectorprimaria.pages.dev/"
+languageCode = "es-mx"
+defaultContentLanguage = "es"
+locale = "es-mx"
+title = "Alfabetización en Sentido Amplio 2026–2027"
+theme = "PaperMod"
+
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+enableEmoji = true
+mainSections = ["posts"]
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+# Hide dates/reading time on all resource pages
+[[cascade]]
+  hideMeta = true
+  [cascade.target]
+    kind = "page"
+
+[params]
+  env = "production"
+  description = "Recursos del Sector 01 Primaria — alfabetización en sentido amplio, evaluación formativa, Aventuras en Papel y Tipi Lector."
+  author = "Sector 01 Primaria"
+
+  defaultTheme = "light"
+  disableThemeToggle = true
+
+  ShowReadingTime = false
+  ShowWordCount = false
+  ShowToc = true
+  TocOpen = false
+  ShowCodeCopyButtons = false
+  ShowShareButtons = false
+  ShowPostNavLinks = false
+  ShowBreadCrumbs = true
+  ShowRssButtonInSectionTermList = false
+  disableSpecial1stPost = true
+
+  images = ["images/banner.jpeg"]
+
+  [params.assets]
+    favicon = "favicon.png"
+    favicon16x16 = "favicon-16x16.png"
+    favicon32x32 = "favicon-32x32.png"
+    apple_touch_icon = "apple-touch-icon.png"
+    safari_pinned_tab = "images/logo.svg"
+
+  [params.profileMode]
+    enabled = false
+
+  [params.fuseOpts]
+    isCaseSensitive = false
+    shouldSort = true
+    location = 0
+    distance = 1000
+    threshold = 0.4
+    minMatchCharLength = 0
+    keys = ["title", "permalink", "summary", "content"]
+
+[[menu.main]]
+  identifier = "recursos"
+  name = "Recursos"
+  url = "/recursos/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "search"
+  name = "Buscar"
+  url = "/search/"
+  weight = 20
+
+[markup]
+  [markup.highlight]
+    noClasses = false

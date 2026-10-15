@@ -1,0 +1,12 @@
+# Project overrides for Spanish UI strings (PaperMod).
+- id: toc
+  translation: "Tabla de contenidos"
+
+- id: home
+  translation: "Inicio"
+
+- id: prev_page
+  translation: "Anterior"
+
+- id: next_page
+  translation: "Siguiente"
