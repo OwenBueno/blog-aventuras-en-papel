@@ -10,7 +10,7 @@ cover:
   alt: "Alfabetización en sentido amplio — Primer grado"
 ---
 
-Materiales de **primer grado** para el aula: taller docente, lecturas de español y orientaciones por nivel conceptual.
+Materiales de **primer grado** para el aula: taller docente, lecturas de español, materiales para la alfabetización y orientaciones por nivel conceptual.
 
 **Enlace compartido por**  
 Mtra. Joahna Maricela Ibarra Montiel  
@@ -35,6 +35,22 @@ ATP Zona 131
 [![Libro de 1.º Español — Lecturas](/images/primer-grado/lecturas.png)](https://seggtogob-my.sharepoint.com/:b:/g/personal/j_ibarram8k3_seg-gto_gob_mx/IQCOyDsBleZ7TpPGalUJNwgmAbi_0AzsU5QY3zHsY01tZcI?e=OzRS1O)
 
 - [Libro de 1.º Español — Lecturas (PDF — SharePoint)](https://seggtogob-my.sharepoint.com/:b:/g/personal/j_ibarram8k3_seg-gto_gob_mx/IQCOyDsBleZ7TpPGalUJNwgmAbi_0AzsU5QY3zHsY01tZcI?e=OzRS1O)
+
+---
+
+## Materiales para la alfabetización
+
+[![MicroTaller 2.0 Célula Sector 01](/images/primer-grado/microtaller-2-celula.png)](https://drive.google.com/file/d/1vMaZuVRh5NUh8lTz5lkMeHczKtw6DZ1k/view?usp=drive_link)
+
+- [MicroTaller 2.0 — Célula Sector 01 (PDF)](https://drive.google.com/file/d/1vMaZuVRh5NUh8lTz5lkMeHczKtw6DZ1k/view?usp=drive_link)
+
+[![Navegando entre letras](/images/primer-grado/navegando-entre-letras.png)](https://drive.google.com/file/d/19KXmvJwKOtrei4JNTp7esHwCHLmc4FLc/view?usp=drive_link)
+
+- [Navegando entre letras (PDF)](https://drive.google.com/file/d/19KXmvJwKOtrei4JNTp7esHwCHLmc4FLc/view?usp=drive_link)
+
+[![Viaje lector](/images/primer-grado/lecturas.png)](https://drive.google.com/file/d/1qCQS_r4msc0RZ4ClAbDr2VAK3a7Os1Qf/view?usp=drive_link)
+
+- [Viaje lector (PDF)](https://drive.google.com/file/d/1qCQS_r4msc0RZ4ClAbDr2VAK3a7Os1Qf/view?usp=drive_link)
 
 ---
 

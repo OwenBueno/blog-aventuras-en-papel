@@ -41,9 +41,9 @@ Material bibliográfico del programa **Aventuras en Papel**, organizado por nive
 
 - [MANUAL PARA PERSONAL DOCENTE - PRIMER GRADO(PDF)](https://aventurasenpapel.com.mx/wp-content/uploads/2026/03/Tomo1-Digital-nvo.pdf)
 
-[![SECUENCIAS DIDÁCTICAS PARA EL APRENDIZAJE DE LA LENGUA - PRIMER GRADO](/images/material-aventuras-en-papel/manual-1er.jpg)](https://seggtogob-my.sharepoint.com/:b:/g/personal/j_ibarram8k3_seg-gto_gob_mx/IQCR1dKPsCmmS5OoUyvi0I-FASQmJsLMG7rKMspA4H9tlN4?e=TBMjxD)
+[![SECUENCIAS DIDÁCTICAS PARA EL APRENDIZAJE DE LA LENGUA - PRIMER GRADO](/images/material-aventuras-en-papel/secuencias-1o-2026.png)](https://drive.google.com/file/d/1VrYju7ar6nFAcfLl2mdbblQ2h7gPaatE/view?usp=sharing)
 
-- [SECUENCIAS DIDÁCTICAS PARA EL APRENDIZAJE DE LA LENGUA - PRIMER GRADO(PDF)](https://seggtogob-my.sharepoint.com/:b:/g/personal/j_ibarram8k3_seg-gto_gob_mx/IQCR1dKPsCmmS5OoUyvi0I-FASQmJsLMG7rKMspA4H9tlN4?e=TBMjxD)
+- [SECUENCIAS DIDÁCTICAS PARA EL APRENDIZAJE DE LA LENGUA - PRIMER GRADO (PDF)](https://drive.google.com/file/d/1VrYju7ar6nFAcfLl2mdbblQ2h7gPaatE/view?usp=sharing)
 
 ---
 
@@ -53,9 +53,9 @@ Material bibliográfico del programa **Aventuras en Papel**, organizado por nive
 
 - [Manual para personal docente — 2.º grado (PDF)](https://aventurasenpapel.com.mx/wp-content/uploads/2026/03/2o_Tomo_vinculos.pdf)
 
-[![SECUENCIAS DIDÁCTICAS PARA EL APRENDIZAJE DE LA LENGUA - SEGUNDO GRADO](/images/material-aventuras-en-papel/secuencias-2er.jpg)](https://aventurasenpapel.com.mx/wp-content/uploads/2026/03/2o_Tomo_vinculos.pdf)
+[![SECUENCIAS DIDÁCTICAS PARA EL APRENDIZAJE DE LA LENGUA - SEGUNDO GRADO](/images/material-aventuras-en-papel/secuencias-2er.jpg)](https://drive.google.com/drive/folders/10rKA8Dx0URTzXZ8SEqfRi_KiWXSMqyjg)
 
-- [SECUENCIAS DIDÁCTICAS PARA EL APRENDIZAJE DE LA LENGUA - SEGUNDO GRADO (PDF)](https://aventurasenpapel.com.mx/wp-content/uploads/2026/03/2o_Tomo_vinculos.pdf)
+- [SECUENCIAS DIDÁCTICAS PARA EL APRENDIZAJE DE LA LENGUA - SEGUNDO GRADO (Carpeta — Google Drive)](https://drive.google.com/drive/folders/10rKA8Dx0URTzXZ8SEqfRi_KiWXSMqyjg)
 
 ---
 
@@ -65,9 +65,9 @@ Material bibliográfico del programa **Aventuras en Papel**, organizado por nive
 
 - [MANUAL PARA PERSONAL DOCENTE - TERCER GRADO (PDF)](https://aventurasenpapel.com.mx/wp-content/uploads/2023/06/Tomo3oGrado_vinculos250623.pdf)
 
-[![SECUENCIAS DIDÁCTICAS PARA EL APRENDIZAJE DE LA LENGUA - TERCER GRADO](/images/material-aventuras-en-papel/secuencias-3er.jpg)](https://seggtogob-my.sharepoint.com/:b:/g/personal/j_ibarram8k3_seg-gto_gob_mx/IQCGZ4HcRKtuTY17XXBy5EgiAWqnqHw-UuOF7e5YQ4qg08s?e=2jVKJ2)
+[![SECUENCIAS DIDÁCTICAS PARA EL APRENDIZAJE DE LA LENGUA - TERCER GRADO](/images/material-aventuras-en-papel/secuencias-3o-2026.png)](https://drive.google.com/file/d/13pe3MfTaFwxWURUGRLL7ywV8u14INrjX/view?usp=sharing)
 
-- [SECUENCIAS DIDÁCTICAS PARA EL APRENDIZAJE DE LA LENGUA - TERCER GRADO (PDF)](https://seggtogob-my.sharepoint.com/:b:/g/personal/j_ibarram8k3_seg-gto_gob_mx/IQCGZ4HcRKtuTY17XXBy5EgiAWqnqHw-UuOF7e5YQ4qg08s?e=2jVKJ2)
+- [SECUENCIAS DIDÁCTICAS PARA EL APRENDIZAJE DE LA LENGUA - TERCER GRADO (PDF)](https://drive.google.com/file/d/13pe3MfTaFwxWURUGRLL7ywV8u14INrjX/view?usp=sharing)
 
 ---
 

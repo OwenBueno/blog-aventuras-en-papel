@@ -9,7 +9,7 @@ cover:
   image: "images/evaluacion-formativa/portada-evaluacion.jpg"
   alt: "Evaluación formativa"
 ---
-Recursos para aplicar, registrar e interpretar la **evaluación formativa** en el proceso de alfabetización. Incluye videos de orientación, carpetas de trabajo e instrumentos diagnósticos.
+Recursos para aplicar, registrar e interpretar la **evaluación formativa** en el proceso de alfabetización. Incluye videos de orientación, una carpeta de evaluación de ejemplo, instrumentos diagnósticos y la evaluación de lectoescritura en cinco momentos.
 
 **Responsable de referencia:** Mtra. Joahna Maricela Ibarra Montiel — ATP Zona Escolar 131.
 
@@ -35,9 +35,9 @@ Recursos para aplicar, registrar e interpretar la **evaluación formativa** en e
 
 ## Carpeta de evaluación
 
-[![Carpeta de evaluación](/images/evaluacion-formativa/carpeta-evaluacion.jpg)](https://docs.google.com/document/d/1PwisUxFbMwKhVrYNg3uRlr-0dN_-_Tvu/edit?usp=sharing&ouid=116907487944151968342&rtpof=true&sd=true)
+[![Carpeta de evaluación — ejemplo](/images/evaluacion-formativa/carpeta-evaluacion-ejemplo.png)](https://docs.google.com/presentation/d/1wjRoWydw1iYWhM5EjoOs5aRSrmdaSrcW/edit?usp=drive_link&ouid=110633892606407542723&rtpof=true&sd=true)
 
-- [Carpeta de evaluación (Documento Google)](https://docs.google.com/document/d/1PwisUxFbMwKhVrYNg3uRlr-0dN_-_Tvu/edit?usp=sharing&ouid=116907487944151968342&rtpof=true&sd=true)
+- [Carpeta de evaluación — ejemplo (Presentación — Google Slides)](https://docs.google.com/presentation/d/1wjRoWydw1iYWhM5EjoOs5aRSrmdaSrcW/edit?usp=drive_link&ouid=110633892606407542723&rtpof=true&sd=true)
 
 [![Niveles conceptuales](/images/evaluacion-formativa/niveles-conceptuales.jpg)](https://drive.google.com/file/d/1yQaVuaSla6GDtUD8bXIXw-sCfp9MZicc/view?usp=sharing)
 
@@ -55,9 +55,13 @@ Recursos para aplicar, registrar e interpretar la **evaluación formativa** en e
 
 ## Instrumentos diagnósticos
 
-[![Instrumento prealfabéticos](/images/evaluacion-formativa/instrumento-prealabetico.jpg)](https://drive.google.com/file/d/1caA5nl7RJ3xbOv0iXlFuoapwBxrbvFT7/view?usp=drive_link)
+[![Instrumento prealfabéticos](/images/evaluacion-formativa/instrumento-prealfabeticos-2026.png)](https://drive.google.com/file/d/1FHtRyPZfvg6iFheCrxWPGH2utO_6s5Dd/view?usp=drive_link)
 
-- [Instrumento diagnóstico para niños prealfabéticos (PDF)](https://drive.google.com/file/d/1caA5nl7RJ3xbOv0iXlFuoapwBxrbvFT7/view?usp=drive_link)
+- [Instrumento diagnóstico para niños prealfabéticos (PDF)](https://drive.google.com/file/d/1FHtRyPZfvg6iFheCrxWPGH2utO_6s5Dd/view?usp=drive_link)
+
+[![Evaluación de lectoescritura en cinco momentos](/images/evaluacion-formativa/cinco-momentos.png)](https://drive.google.com/file/d/1tNTUoClp7Bd1dCHb9kxYLropxTVVDLu8/view?usp=drive_link)
+
+- [Evaluación de lectoescritura en cinco momentos (PDF)](https://drive.google.com/file/d/1tNTUoClp7Bd1dCHb9kxYLropxTVVDLu8/view?usp=drive_link)
 
 ### Instrumento Hess-Mora — Convenciones básicas de la lengua escrita
 

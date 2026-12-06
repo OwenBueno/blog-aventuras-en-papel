@@ -1,0 +1,11 @@
+{{- $id := .Get "id" -}}
+{{- $title := .Get "title" | default "Documento de Google Drive" -}}
+<div class="video-embed">
+  <iframe
+    src="https://drive.google.com/file/d/{{ $id }}/preview"
+    title="{{ $title }}"
+    allow="autoplay; fullscreen"
+    allowfullscreen
+    loading="lazy"
+  ></iframe>
+</div>

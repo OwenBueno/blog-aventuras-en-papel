@@ -4,7 +4,7 @@ categories:
       - title: Calendario escolar estatal Guanajuato
         url: /calendario-escolar/
         image: images/calendario-escolar/calendario-portada.jpg
-        description: Calendario oficial de 185 días de clase.
+        description: Calendario oficial de 185 días y ruta de implementación PAF 2026–2027.
 
   - name: Materiales de aula
     items:
@@ -31,6 +31,17 @@ categories:
         url: /intervenciones-educativas/
         image: images/intervenciones-educativas/intervenciones-portada.png
         description: Conferencias, Tipi Lector y visitas pedagógicas.
+
+  - name: Acompañamiento pedagógico
+    items:
+      - title: Célula de Sector y LEEL
+        url: /celula-sector-leel/
+        image: images/celula-sector-leel/cedula-sector.jpg
+        description: Cédula del sector e infografías del acompañamiento.
+      - title: Figuras de acompañamiento
+        url: /figuras-acompanamiento/
+        image: images/figuras-acompanamiento/homa.png
+        description: Observables de lengua, visitas pedagógicas y HOMA.
 
   - name: Formación y videos
     items:

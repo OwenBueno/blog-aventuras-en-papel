@@ -26,6 +26,10 @@ Materiales listos para imprimir y colocar en el aula. Apoyan la rutina diaria, l
 
 ## Plantillas de organización
 
+[![Engargolado calendario y pase de lista 2026–2027](/images/material-alfabetizacion/calendario-pase-lista-26-27.png)](https://drive.google.com/file/d/1S-PpSOwNfCOUzeHRnMUtMqROwauKhT3v/view?usp=drive_link)
+
+- [Engargolado — Calendario y pase de lista 2026–2027 (PDF)](https://drive.google.com/file/d/1S-PpSOwNfCOUzeHRnMUtMqROwauKhT3v/view?usp=drive_link)
+
 [![Plantilla calendario](/images/material-alfabetizacion/plantilla-calendario.jpg)](https://drive.google.com/file/d/1kzGNIhoZ358B2aKFlnsZtm_-VTYeJPEu/view?usp=sharing)
 
 - [Plantilla — Calendario (PDF)](https://drive.google.com/file/d/1kzGNIhoZ358B2aKFlnsZtm_-VTYeJPEu/view?usp=sharing)
@@ -44,9 +48,9 @@ Materiales listos para imprimir y colocar en el aula. Apoyan la rutina diaria, l
 
 - [Referente — Alfabeto por separado / animales (PDF)](https://drive.google.com/file/d/1GGUUNOcLpS2hCq9ZM0TW_voBonp_-IcF/view?usp=sharing)
 
-[![Referente números](/images/material-alfabetizacion/referente-numeros.jpg)](https://drive.google.com/file/d/1C9lrf4Rg0BxJry3vXxh83kUn5noejQAk/view?usp=sharing)
+[![Referente números del 1 al 100](/images/material-alfabetizacion/numeros-1-100.jpg)](https://drive.google.com/file/d/1ntpRF6ENhe6HemIjOlOZoMyMs0QpQbIT/view?usp=drive_link)
 
-- [Referente — Números (PDF)](https://drive.google.com/file/d/1C9lrf4Rg0BxJry3vXxh83kUn5noejQAk/view?usp=sharing)
+- [Referente — Números del 1 al 100 (Imagen)](https://drive.google.com/file/d/1ntpRF6ENhe6HemIjOlOZoMyMs0QpQbIT/view?usp=drive_link)
 
 [![Referente colores](/images/material-alfabetizacion/referente-colores.jpg)](https://drive.google.com/file/d/14lvmlpxoRzEj6tt8zj4ibU13s-Vc31Vh/view?usp=sharing)
 
